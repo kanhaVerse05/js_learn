@@ -9,5 +9,8 @@ accountCity = "Delhi"
  accountCity = "New DElhi"
  accountState = "West Delhi"
 console.log(accountId);
-
+/* 
+perfer to not use var
+because of issue in block scop and functional scope
+*/ 
 console.table([accountId, accountEmail, accountPassword, accountCity, accountState]);
